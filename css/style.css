@@ -1,0 +1,94 @@
+@import url("reset.css");
+
+
+
+.div2 {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.image-x1,
+.image-x2,
+.image-x3 {
+  border-radius: 100px;
+}
+
+
+.picture-class__image {
+  border-radius: 60px;
+}
+
+.Image-srcset {
+  border-radius: 60px;
+}
+
+.Image-src {
+  border-radius: 60px;
+}
+
+img:last-child {
+  margin-bottom: 0px;
+}
+
+
+
+div {
+  margin-bottom: 30px;
+  border-color: rgb(147, 145, 145);
+  border-radius: 20px;
+  background-color: rgb(147, 145, 145);
+  border-style: solid;
+  border-width: 4px;
+  border-radius: 5px;
+  align-items: center;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+
+img {
+  margin-bottom: 20px;
+}
+
+
+
+p {
+  font-family: Lato, sans-serif;
+  font-weight: 700;
+  color: rgb(234, 234, 234);
+  font-size: 40px;
+}
+
+.pHeader {
+  color: rgb(52, 52, 52);
+  background-color: rgb(172, 172, 172);
+  border-radius: 7px;
+  margin-top: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+.footer {
+  color: rgb(27, 27, 27);
+  background-color: rgb(156, 156, 156);
+  margin-bottom: 0px;
+  margin-top: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  
+}
+
+footer {
+  margin-bottom: -7px;
+  border-color: rgb(156, 156, 156);
+  border-style: solid;
+  border-width: 4px;
+  border-radius: 5px;
+}
+
+
+body {  
+  margin: 0px;
+  text-align: center;
+}
